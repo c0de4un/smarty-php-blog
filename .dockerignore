@@ -1,0 +1,6 @@
+.git
+.idea
+vendor
+var/cache
+var/templates_c
+.env

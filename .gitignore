@@ -1,2 +1,8 @@
 .idea
 .env
+/vendor/
+/var/templates_c/*
+!/var/templates_c/.gitkeep
+/var/cache/*
+!/var/cache/.gitkeep
+/public/css/app.css

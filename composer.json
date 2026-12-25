@@ -1,0 +1,22 @@
+{
+    "name": "c0de4un/smarty-php-blog",
+    "description": "PHP 8.1 blog with Smarty, MySQL, Redis and Docker without frameworks",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "smarty/smarty": "^5.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
