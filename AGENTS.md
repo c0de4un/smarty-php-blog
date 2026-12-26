@@ -211,7 +211,7 @@ Full rules live in `CODESTYLE.md §7`. The essentials:
 
 ## 8. Caching Conventions
 
-The Redis client is **phpredis** (the PECL `redis` extension, already enabled in `docker/php/Dockerfile`). Do not add Predis.
+The Redis client is **Predis** (`predis/predis`, installed via Composer). The `phpredis` PECL extension stays enabled in `docker/php/Dockerfile`, but application code uses `Predis\Client`.
 
 - Pattern: **Cache-Aside**. On read, check Redis; on a miss, load from MySQL, store the result, then return.
 - **Graceful degradation is mandatory**: wrap every Redis call in `try/catch`. If Redis is unavailable, the request must fall back to MySQL and still succeed — the site must never return 500 because of the cache. Log failures via `error_log()`.
