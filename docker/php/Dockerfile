@@ -14,7 +14,7 @@ RUN docker-php-ext-install -j$(nproc) \
     pdo_mysql \
     zip
 
-# Redis через PECL: в проде и в твоём стеке это phpredis, не Predis
+
 RUN pecl install redis \
     && docker-php-ext-enable redis
 
